@@ -1,0 +1,44 @@
+
+<html>
+    <head>
+        <style>
+            .cartão {
+                position: relative;
+                display: flex;
+                align-items: center;
+                gap: 30px;
+                border: 1px solid gray;
+                border-radius: 5px;
+                padding: 5px;
+                font-family: 'Segoe UI';
+                color: cornflowerblue;
+                margin-bottom: 15px;
+            }
+
+            h2 {
+                position: absolute;
+                top: 0px;
+                right: 0px;
+                margin: 0 10px;
+                color: gray;
+            }
+
+            img {
+                width: 120px;
+            }
+        </style>
+    </head>
+
+    <body>
+        <h1>Roleta Pokémon</h1>
+
+        {% for i in range(numeros|length) %}
+            <div class="cartão">
+                <img src="{{ imagens[i] }}">
+                <h2>#{{ numeros[i] }}</h2>
+                <h1>{{ nomes[i] }}</h1>
+            </div>
+        {% endfor %}
+
+    </body>
+</html>
